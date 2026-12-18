@@ -1,90 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>University Books - The Course Advisor Conference</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="site-banner">
-    <div class="banner-inner">
-      <div class="banner-domain">www.teaconference.edu.ng</div>
-      <h1>The Course Advisor Conference</h1>
-    </div>
-  </header>
-
-  <nav class="top-nav">
-    <div class="top-nav-inner">
-      <a href="index.html">&larr; Home</a>
-      <div class="nav-links">
-        <a href="about.html">About</a>
-        <a href="registration.html">Participants Registration</a>
-        <a href="books.html" class="active">University Books</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Books - The Course Advisor Conference</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-banner">
+      <div class="banner-inner">
+        <div class="banner-domain">www.teaconference.edu.ng</div>
+        <h1>The Course Advisor Conference</h1>
       </div>
-    </div>
-  </nav>
+    </header>
 
-  <main>
-    <article class="content-panel">
-      <h2>University Books</h2>
+    <nav class="top-nav">
+      <div class="top-nav-inner">
+        <a href="index.html" class="nav-home">&larr; Home</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          &#9776; Menu
+        </button>
+        <div class="nav-links">
+          <a href="about.html" class="active">About</a>
+          <a href="registration.html">Participants Registration</a>
+          <a href="books.html">University Books</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <article class="content-panel">
+        <h2>University Books</h2>
+        <p>
+          Browse placeholder handbooks, curriculum guides, and recommended
+          university textbooks. Replace these entries in
+          <code>books.html</code> with your actual book list.
+        </p>
+
+        <div class="search-bar">
+          <input
+            type="text"
+            id="bookSearch"
+            placeholder="Search by title or author..."
+          />
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Advising">Advising Guides</option>
+            <option value="Curriculum">Curriculum</option>
+            <option value="Reference">General Reference</option>
+          </select>
+        </div>
+
+        <table class="book-table" id="bookTable">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Category</th>
+              <th>Edition</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-category="Advising">
+              <td>Handbook for University Course Advisors</td>
+              <td>Academic Affairs Committee</td>
+              <td>Advising</td>
+              <td>2026 Ed.</td>
+            </tr>
+            <tr data-category="Curriculum">
+              <td>Undergraduate Curriculum Planning Guide</td>
+              <td>Prof. A. Bello</td>
+              <td>Curriculum</td>
+              <td>3rd Ed.</td>
+            </tr>
+            <tr data-category="Reference">
+              <td>Student Academic Support &amp; Mentorship</td>
+              <td>Dr. C. Okafor</td>
+              <td>Reference</td>
+              <td>1st Ed.</td>
+            </tr>
+            <tr data-category="Advising">
+              <td>Navigating Credit Loads and Course Registration</td>
+              <td>Faculty Advisory Board</td>
+              <td>Advising</td>
+              <td>2nd Ed.</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+    </main>
+
+    <footer class="site-footer">
       <p>
-        Browse placeholder handbooks, curriculum guides, and recommended university textbooks.
-        Replace these entries in <code>books.html</code> with your actual book list.
+        &copy; 2026 The Course Advisor Conference &middot;
+        www.teaconference.edu.ng
       </p>
-
-      <div class="search-bar">
-        <input type="text" id="bookSearch" placeholder="Search by title or author...">
-        <select id="categoryFilter">
-          <option value="all">All Categories</option>
-          <option value="Advising">Advising Guides</option>
-          <option value="Curriculum">Curriculum</option>
-          <option value="Reference">General Reference</option>
-        </select>
-      </div>
-
-      <table class="book-table" id="bookTable">
-        <thead>
-          <tr>
-            <th>Title</th>
-            <th>Author</th>
-            <th>Category</th>
-            <th>Edition</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr data-category="Advising">
-            <td>Handbook for University Course Advisors</td>
-            <td>Academic Affairs Committee</td>
-            <td>Advising</td>
-            <td>2026 Ed.</td>
-          </tr>
-          <tr data-category="Curriculum">
-            <td>Undergraduate Curriculum Planning Guide</td>
-            <td>Prof. A. Bello</td>
-            <td>Curriculum</td>
-            <td>3rd Ed.</td>
-          </tr>
-          <tr data-category="Reference">
-            <td>Student Academic Support &amp; Mentorship</td>
-            <td>Dr. C. Okafor</td>
-            <td>Reference</td>
-            <td>1st Ed.</td>
-          </tr>
-          <tr data-category="Advising">
-            <td>Navigating Credit Loads and Course Registration</td>
-            <td>Faculty Advisory Board</td>
-            <td>Advising</td>
-            <td>2nd Ed.</td>
-          </tr>
-        </tbody>
-      </table>
-    </article>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 The Course Advisor Conference &middot; www.teaconference.edu.ng</p>
-  </footer>
-  <script src="script.js"></script>
-</body>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>

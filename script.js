@@ -35,3 +35,15 @@ if (bookSearch && categoryFilter) {
   bookSearch.addEventListener("input", filterBooks);
   categoryFilter.addEventListener("change", filterBooks);
 }
+
+// Mobile hamburger menu toggle
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.innerHTML = isOpen ? "&times; Close" : "&#9776; Menu";
+  });
+}
