@@ -1,4 +1,4 @@
-The Course Advisor Conference Website (www.teaconference.edu.ng)
+The Course Advisor Conference Website (www.tcaconfrence.edu.ng)
 ==============================================================
 
 HOW TO RUN LOCALLY:
