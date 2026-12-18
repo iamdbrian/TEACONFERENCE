@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Participants Registration - The Course Advisor Conference</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-banner">
+    <div class="banner-inner">
+      <div class="banner-domain">www.teaconference.edu.ng</div>
+      <h1>The Course Advisor Conference</h1>
+    </div>
+  </header>
+
+  <nav class="top-nav">
+    <div class="top-nav-inner">
+      <a href="index.html">&larr; Home</a>
+      <div class="nav-links">
+        <a href="about.html">About</a>
+        <a href="registration.html" class="active">Participants Registration</a>
+        <a href="books.html">University Books</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <article class="content-panel">
+      <h2>Participants Registration</h2>
+      <p>Complete the form below to register for the upcoming Course Advisor Conference.</p>
+
+      <form id="registrationForm">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="e.g., Dr. Adewale Ogunleye">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="name@university.edu.ng">
+        </div>
+
+        <div class="form-group">
+          <label for="institution">University / Institution</label>
+          <input type="text" id="institution" name="institution" required placeholder="Enter your institution name">
+        </div>
+
+        <div class="form-group">
+          <label for="department">Department / Faculty</label>
+          <input type="text" id="department" name="department" required placeholder="e.g., Computer Science">
+        </div>
+
+        <div class="form-group">
+          <label for="role">Role</label>
+          <select id="role" name="role">
+            <option value="Course Advisor">Course Advisor</option>
+            <option value="Head of Department">Head of Department</option>
+            <option value="Faculty Member">Faculty Member</option>
+            <option value="Student Representative">Student Representative</option>
+            <option value="Guest / Other">Guest / Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Questions or Special Requests (Optional)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Any notes for the organizers..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Registration</button>
+      </form>
+
+      <div id="formMessage" class="form-message"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 The Course Advisor Conference &middot; www.teaconference.edu.ng</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
